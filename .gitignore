@@ -1,0 +1,5 @@
+# Local sources for generating the published demo images and animations
+/hero_gif/
+
+# Unused lab logo kept locally
+/assets/logos/aibl.png
