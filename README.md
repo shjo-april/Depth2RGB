@@ -167,6 +167,21 @@ For each generator, the pretrained and D2R-adapted versions receive the **same p
 | Qwen-Inpainting | 0.100 → 0.082 | 0.920 → 0.954 | 20.47 → 21.55 | +1.08 dB |
 | FLUX.1-Fill | 0.088 → 0.067 | 0.942 → 0.970 | 21.97 → 24.02 | +2.05 dB |
 
+### Does depth conditioning help editing models place the object?
+
+On the same 139 AnyInsertion++ held-out edits, **FLUX.3-Klein** gains **3.8 dB** in PSNR and **Qwen-Image-2.1-Turbo** gains **2.4 dB** over RGB-only fine-tuning. In a matched example, both RGB-only editors remove the hand holding a cup. Both D2R outputs preserve the hand beneath it (revised manuscript, Fig. D8).
+
+| Editing model | Configuration | AbsRel ↓ | δ₁ ↑ | RMSE ↓ | PSNR (dB) ↑ | LPIPS ↓ |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| FLUX.3-Klein (6B) | Released weights | 0.271 | 0.777 | 0.097 | 16.3 | 0.351 |
+| FLUX.3-Klein (6B) | RGB-only fine-tuning | 0.154 | 0.878 | 0.069 | 19.3 | 0.251 |
+| FLUX.3-Klein (6B) | **Depth-to-RGB** | **0.071** | **0.968** | **0.042** | **23.1** | **0.138** |
+| Qwen-Image-2.1-Turbo (7B) | Released weights | 0.167 | 0.859 | 0.074 | 18.7 | 0.270 |
+| Qwen-Image-2.1-Turbo (7B) | RGB-only fine-tuning | 0.129 | 0.903 | 0.057 | 20.4 | 0.198 |
+| Qwen-Image-2.1-Turbo (7B) | **Depth-to-RGB** | **0.076** | **0.961** | **0.044** | **22.8** | **0.152** |
+
+Table C6 of the revised manuscript (Appendix C.3.3) compares configurations within each editor, with the placement mask supplied as an image. The aggregate records do not specify which depth maps were used at evaluation or establish equal training budgets.
+
 <a name="code-and-data"></a>
 <a name="code-release"></a>
 
