@@ -2,6 +2,8 @@
 
 <h1>Depth-to-RGB: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing</h1>
 
+<h3>ICLR 2027</h3>
+
 <p>
   <a href="https://shjo-april.github.io/Depth2RGB/"><img src="assets/links/project.svg" alt="Project page"></a>
   <a href="https://arxiv.org/pdf/2610.09125"><img src="assets/links/paper.svg" alt="Read the paper (PDF)"></a>
@@ -187,7 +189,7 @@ Table C6 of the revised manuscript (Appendix C.3.3) compares configurations with
 
 ## 📦 Release plan
 
-The paper is under review. Inference will be available first, followed by training code.
+The paper was accepted to ICLR 2027. Inference will be available first, followed by training code.
 
 ☑ Publish the [project page](https://shjo-april.github.io/Depth2RGB/).<br>
 ☑ Post the [paper on arXiv](https://arxiv.org/abs/2610.09125).<br>
@@ -211,10 +213,10 @@ We are also grateful to the researchers behind Depth Anything V1 and V3, Depth P
 ## 📖 Citation
 
 ~~~bibtex
-@article{jo2026d2r,
+@inproceedings{jo2027d2r,
   title = {Depth-to-RGB: Repurposing a Frozen Depth Estimator for Geometry-Guided Compositing},
   author = {Jo, Sanghyun and Lim, Chae Yeon and Lee, Donghwan and Kim, Sihyun and Kim, Soo Ye and Kim, Kyungsu},
-  journal = {arXiv preprint arXiv:2610.09125},
-  year = {2026}
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027}
 }
 ~~~
